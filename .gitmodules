@@ -163,3 +163,6 @@
 [submodule "generators/radiance"]
 	path = generators/radiance
 	url = https://github.com/ucb-bar/radiance.git
+[submodule "generators/bobcat"]
+	path = generators/bobcat
+	url = https://github.com/tenstorrent/riscv-ocelot.git
